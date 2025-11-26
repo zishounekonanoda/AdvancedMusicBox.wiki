@@ -4,9 +4,10 @@ https://www.spigotmc.org/resources/noteblockapi.19287/
 
 次に AdvancedMusicBox.jar を plugins フォルダに入れます。サーバーを初めて起動すると、config.yml と songs フォルダが生成されます。
 
-2 オクターブを超える楽曲を正確に再生するには、以下のリソースパック（instruments.zip または instruments.mcpack）を必ず導入してください。  
+2オクターブを超える楽曲を正確に再生するには、以下のリソースパック（instruments.zip または instruments.mcpack）をサーバーサイドに必ず導入してください。GeyserMCを使用している場合はmcpack(統合版)のものも必要です。設定方法は各自調べてください。
+  
 https://github.com/koca2000/NoteBlockAPI  
-導入後、config.yml の `enable10octave: true` を有効にし、プレイヤーにもリソースパックの適用を求めてください。
+導入後、config.yml の `enable10octave: true` を有効にしてください。
 
 # 設定
 config.yml では、動作や表示に関する幅広い設定を英日併記で調整できます。
